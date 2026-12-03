@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "final",
   "site": {
     "name": "שומעת וקוראת",
     "url": "https://noaroich12-arch.github.io/reading-with-highlight/",
@@ -8,16 +8,16 @@
     "description": "הדבקת טקסט באנגלית, הקראה בקול עם סימון המילה, ומילון לעברית"
   },
   "owner": {
-    "name": "",
-    "email": "",
+    "name": "נועה רויך",
+    "email": "noaroich12+koret@gmail.com",
     "phone": ""
   },
   "accessibility": {
     "audit_by": "self",
     "auditor": "",
     "coordinator": {
-      "name": "",
-      "email": "",
+      "name": "נועה רויך",
+      "email": "noaroich12+koret@gmail.com",
       "phone": ""
     },
     "response_days": 14,
@@ -147,7 +147,12 @@
         "retention": "עד שמבטלים בדף הפרטיות"
       }
     ],
-    "cache": []
+    "cache": [
+      {
+        "name": "reading-with-highlight-v1",
+        "purpose": "שמירת קבצי האתר במכשיר כדי שייפתח מהר וגם בלי רשת"
+      }
+    ]
   },
   "third_parties": [
     {
